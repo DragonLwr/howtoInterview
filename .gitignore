@@ -11,7 +11,7 @@ data/
 
 # 前端
 node_modules/
-frontend/dist/
+# 注意：frontend/dist 需要提交（start.bat 直接托管构建产物，让新用户免装 Node.js）
 
 # 系统
 .DS_Store

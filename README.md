@@ -9,7 +9,15 @@
 - **🗂 历史记录**：所有报告保存在本机 SQLite，随时回看，形成你的个人题库与错题本。
 - **🌗 深浅色主题**：右上角一键切换，默认跟随系统，选择自动记住。
 
-## 快速开始（3 步）
+## 快速开始
+
+### 第 0 步：安装 Python（唯一必装的前置，约 2 分钟）
+
+1. 到 [python.org 下载页](https://www.python.org/downloads/) 下载 Windows 安装包（需要 3.10 以上，推荐 3.11 / 3.12）
+2. 安装第一屏**务必勾选 "Add python.exe to PATH"**，然后 Install Now
+3. 装完后打开 cmd 输入 `python --version`，能显示版本号即成功
+
+> 不需要装 Git：仓库主页点绿色 **Code → Download ZIP**，解压即用；也不需要 Node.js（前端构建产物已随仓库提供）、不需要 ffmpeg。
 
 ### 第 1 步：注册免费 API Key（约 3 分钟）
 
@@ -51,6 +59,8 @@ npm run dev        # http://localhost:5173，/api 自动代理到 8000
 # 前端改完后重新构建（start.bat 用的是构建产物）
 npm run build
 ```
+
+> ⚠️ `frontend/dist/` 是随仓库提交的（这样新用户不用装 Node.js）。每次前端改动后记得 `npm run build`，并把新的 dist 一起 commit + push。
 
 ### 测试
 
